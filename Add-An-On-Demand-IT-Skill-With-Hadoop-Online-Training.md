@@ -26,7 +26,7 @@ Apache Hadoop is an 100% open source framework for distributed storage and proce
 * Flume, Chukwa, Avro, Scribe, Thrift
 * Hadoop Challenges
 
-#hadooptraining,#hadooponlinetraining,#hadooponlineclasses
+ #hadooptraining,#hadooponlinetraining,#hadooponlineclasses
 
 **About TekSlate**:
 
