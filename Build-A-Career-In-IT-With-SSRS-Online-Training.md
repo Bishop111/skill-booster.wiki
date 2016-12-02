@@ -1,6 +1,4 @@
-                                                      ![ssrs online training](http://d2pkmwbral2204.cloudfront.net/wp-content/uploads/2015/03/ssrs-training.png)
-
-**What is SQL Server Reporting Services (SSRS)?**
+**What is SQL Server Reporting Services (SSRS)?**![ssrs online training](http://d2pkmwbral2204.cloudfront.net/wp-content/uploads/2015/03/ssrs-training.png)
 [SQL Server Reporting Services](http://tekslate.com/ssrs-training/) is a solution that customers deploy on their own premises for creating, publishing, and managing reports, then delivering them to the right users in different ways, whether that’s viewing them in web browser, on their mobile device, or as an email in their in-box.
 
 For SQL Server 2016, Reporting Services offers an updated suite of products:
